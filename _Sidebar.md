@@ -34,7 +34,7 @@ Kibana
 
 기타
 
-* AWS EC2 생성 및 접속
+* [AWS EC2 생성 및 접속](https://github.com/hongck/ELK-Stack/wiki/AWS-EC2-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%A0%91%EC%86%8D)
 * Elastic Stack 설치 및 환경 설정
 * 필수 Linux 명령어
 
