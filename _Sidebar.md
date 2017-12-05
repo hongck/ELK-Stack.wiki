@@ -1,6 +1,6 @@
 Elasticsearch
 
-* Data Type
+* [Data Type](https://github.com/hongck/ELK-Stack/wiki/Data-Type)
 * [API](https://github.com/hongck/ELK-Stack/wiki/API)
 * Aggregation
   * Bucket Agg
