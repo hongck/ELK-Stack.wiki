@@ -18,46 +18,28 @@
 
 * [AWS 접속](https://aws.amazon.com/ko)
 
-[[ images/aws/create/main.png | height = 500px | width = 1024px]]
 
 * [`로그인` : 회원이면 로그인, 처음이면 회원가입 후 로그인](https://signin.aws.amazon.com/signin?client_id=arn%3Aaws%3Aiam%3A%3A015428540659%3Auser%2Fhomepage&redirect_uri=https%3A%2F%2Fconsole.aws.amazon.com%2Fconsole%2Fhome%3Fstate%3DhashArgs%2523%26isauthcode%3Dtrue&page=resolve)
 
-[[ images/aws/create/login.png | height = 500px | width = 1024px]]
 
 * `Region` : 아시아태평양(서울) 선택
 
-[[ images/aws/create/region.png | height = 500px | width = 1024px]]
-
 * `EC2` 선택
-
-[[ images/aws/create/ec2.png | height = 500px | width = 1024px]]
 
 * 인스턴스 생성
     * `인스턴스 시작` 선택
         * AMI 중에서 원하는 Image 선택
         * READMD.md에서 언급했듯이 본 project에서는 `Amazon Linux AMI 2017.09.1 - ami-1196317f` 사용
 
-        [[ images/aws/create/instance_step1.gif | height = 500px | width = 1024px]]
-
     * `인스턴스 유형` 선택 : 프리티어 사용 예정이므로 `t2.micro` 선택
-
-    [[ images/aws/create/instance_step2.png | height = 500px | width = 1024px]]
 
     * `인스턴스 세부정보` 
 
-    [[ images/aws/create/instance_step3.png | height = 500px | width = 1024px]]
-
     * `스토리지 추가` 
-
-    [[ images/aws/create/instance_step4.png | height = 500px | width = 1024px]]
 
     * `태그 추가` 
 
-    [[ images/aws/create/instance_step5.png | height = 500px | width = 1024px]]
-
     * `보안 그룹 구성`
-
-    [[ images/aws/create/instance_step6.gif | height = 500px | width = 1024px]]
 
     | 포트 범위 | 설명 |
     |----- |-------------|
@@ -71,19 +53,13 @@
         * 본인 만의 키 페어 이름 임의로 입력
         * 키 페어 다운로드
 
-    [[ images/aws/create/instance_step7.gif | height = 500px | width = 1024px]]
-
     * `인스턴스 생성 완료`
-
-    [[ images/aws/create/instance_step8.gif | height = 500px | width = 1024px]]
 
 <a name='connect'></a>
 #### AWS EC2 Instance 접속
 
 <a name='connect-mac'></a>
 * Mac OS : `gee`는 사용자 이름으로 본인 컴퓨터 사용자 이름으로 변경
-
-    [[ images/aws/connect/mac/main.gif | height = 500px | width = 1024px]]
 
     * 터미널 애플리케이션 실행 
     * aws_key directory 생성 : `$ mkdir /Users/gee/aws_key` 
@@ -99,9 +75,7 @@
     * [PuTTY 다운로드](http://www.putty.org/)
         * [페이지 이동](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
         * [시스템 종류에 맞는 putty 다운로드]
-        [[ images/aws/connect/windows/putty_download.png | height = 500px | width = 1024px]]
         * [시스템 종류에 맞는 puttygen 다운로드]
-        [[ images/aws/connect/windows/puttygen_download.png | height = 500px | width = 1024px]]
 
     * ppk 파일 생성
         * puttygen.exe 실행
@@ -109,8 +83,6 @@
         * 키 페어 선택 (fc-test.pem)
         * parameters - type of key to generate => SSH 선택
         * Save private key 선택
-
-        [[ images/aws/connect/windows/puttygen.gif | height = 500px | width = 1024px]]
 
     * EC2 접속
         * putty.exe 실행
@@ -123,5 +95,3 @@
         * Category - Connection - SSH - Auth : `Private key file for authentication`
         * Category - Session - Saved Session : 저장할 임의의 Session 이름 입력 후 저장
         * Open 선택
-
-        [[ images/aws/connect/windows/putty.gif | height = 500px | width = 1024px]]
