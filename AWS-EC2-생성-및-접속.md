@@ -83,7 +83,7 @@
 <a name='connect-mac'></a>
 * Mac OS : `gee`는 사용자 이름으로 본인 컴퓨터 사용자 이름으로 변경
 
-    [[ images/aws/connect/mac/main.gif | height = 500px | width = 1024px]]
+    [[ https://github.com/hongck/ELK-Stack/blob/master/images/aws/connect/mac/main.gif | height = 500px | width = 1024px]]
 
     * 터미널 애플리케이션 실행 
     * aws_key directory 생성 : `$ mkdir /Users/gee/aws_key` 
@@ -99,7 +99,7 @@
     * [PuTTY 다운로드](http://www.putty.org/)
         * [페이지 이동](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
         * [시스템 종류에 맞는 putty 다운로드]
-        [[ images/aws/connect/windows/putty_download.png | height = 500px | width = 1024px]]
+        [[ https://github.com/hongck/ELK-Stack/blob/master/images/aws/connect/windows/putty_download.png | height = 500px | width = 1024px]]
         * [시스템 종류에 맞는 puttygen 다운로드]
         [[ https://github.com/hongck/ELK-Stack/blob/master/images/aws/connect/windows/puttygen_download.png | height = 500px | width = 1024px]]
 
