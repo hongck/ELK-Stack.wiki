@@ -11,16 +11,20 @@
     * [Elasticsearch 설치](#install_elasticsearch)
     * [Logstash 설치](#install_logstash)
     * [Kibana 설치](#install_kibana)
+    * Beats 설치
+        * [Filebeat 설치](#install_filebeat)
+        * [Metricbeat 설치](#install_metricbeat)
 * 환경설정
     * [Elasticsearch 환경설정](#configure_elasticsearch)
         * [Bootstarp Checks](#bootstrap)
         * [JVM Options](#jvm)
         * [Network](#elasticsearch_network)
-    * [Kibana 환경설정](#configure_elasticsearch)
-        * [Network[(#kibana_network)
+    * Kibana 환경설정
+        * [Network](#kibana_network)
 * 애플리케이션 실행
     * [Elasticsearch 시작](#start_elasticsearch)
     * [Kibana 시작](#start_kibana)
+
 ---
 
 <a name='java'></a>
@@ -30,6 +34,8 @@
 
 `$ java -version`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/java_version_before.png | height = 500px | width = 1024px]]
+
 #### Java 1.8 다운로드
 
 ```
@@ -38,17 +44,25 @@ $ sudo wget -c --no-check-certificate --no-cookies --header "Cookie: oraclelicen
 $ sudo tar -xzvf jdk-8u141-linux-x64.tar.gz
 ```
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/download_java.gif | height = 500px | width = 1024px]]
+
 #### Java 1.8 설치
 
 `$ sudo alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8.0_141/bin/java 2`
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/install_java.png | height = 500px | width = 1024px]]
 
 #### Java 1.8을 default로 설정
 
 `$ sudo alternatives --config java`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/set_default_java.gif | height = 500px | width = 1024px]]
+
 #### Java 버전 다시 확인 
 
 `$ java -version`
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/java_version_after.png | height = 500px | width = 1024px]]
 
 ---
 
@@ -62,13 +76,19 @@ $ cd ~
 $ mkdir fc
 $ cd fc
 ```
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/directory.gif | height = 500px | width = 1024px]]
+
 #### Elasticsearch 다운로드
 
 `$ wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.6.4.tar.gz`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/download_elasticsearch.gif | height = 500px | width = 1024px]]
+
 #### Elasticsearch 설치 파일 압축 해제
 
 `$ tar -xzvf elasticsearch-5.6.4.tar.gz`
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/uncompress_elasticsearch.gif | height = 500px | width = 1024px]]
 
 #### Elasticsearch 설치 파일 제거
 
@@ -83,9 +103,13 @@ $ cd fc
 
 `$ wget https://artifacts.elastic.co/downloads/logstash/logstash-5.6.4.tar.gz`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/download_logstash.gif | height = 500px | width = 1024px]]
+
 #### Logstash 설치 파일 압축 해제
 
 `$ tar -xzvf logstash-5.6.4.tar.gz`
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/uncompress_logstash.gif | height = 500px | width = 1024px]]
 
 #### Logstash 설치 파일 제거
 
@@ -100,13 +124,49 @@ $ cd fc
 
 `$ wget https://artifacts.elastic.co/downloads/kibana/kibana-5.6.4-linux-x86_64.tar.gz`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/download_kibana.gif | height = 500px | width = 1024px]]
+
 #### Kibana 설치 파일 압축 해제
 
 `$ tar -xzvf kibana-5.6.4-linux-x86_64.tar.gz`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/uncompress_kibana.gif | height = 500px | width = 1024px]]
+
 #### Kibana 설치 파일 제거
 
 `$ rm kibana-5.6.4.tar.gz`
+
+---
+
+<a name='install_filebeat'></a>
+### Filebeat 설치
+
+#### Filebeat 다운로드
+`$ wget https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-5.6.4-linux-x86_64.tar.gz`
+
+#### Filebeat 설치 파일 압축 해제
+
+`$ tar -xzvf filebeat-5.6.4-linux-x86_64.tar.gz`
+
+#### Filebeat 설치 파일 제거
+
+`$ rm filebeat-5.6.4.tar.gz`
+
+---
+
+<a name='install_metricbeat'></a>
+### Metricbeat 설치
+
+#### Metricbeat 다운로드
+`$ wget https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-5.6.4-linux-x86_64.tar.gz`
+
+#### Metricbeat 설치 파일 압축 해제
+
+`$ tar -xzvf metricbeat-5.6.4-linux-x86_64.tar.gz`
+
+#### Metricbeat 설치 파일 제거
+
+`$ rm metricbeat-5.6.4.tar.gz`
 
 ---
 
@@ -135,7 +195,9 @@ $ cd fc
          $ sudo su
          $ su - ec2-user
          ```
-         * 작업 후 재확인 : `$ ulimit -Hn # have it checked`
+         * 작업 후 재확인 : `$ ulimit -Hn`
+
+         [[ https://github.com/hongck/ELK-Stack/blob/master/images/install/max_file_descriptor.gif | height = 500px | width = 1024px]]
 
 * virtual memory areas 늘리기
     * 설명
@@ -151,11 +213,20 @@ $ cd fc
             * 편집 모드 변경 : `i` 입력
             * sysctl.conf 가장 아래에 `vm.max_map_count=262144` 입력
             * 저장 : `ESC 누르고 :wq 입력 후 Enter`
-            * 재시작 : `$ reboot`
+            * 재시작 : `$ sudo reboot`
             * AWS EC2 재접속
-                * 형식 : `$ ssh -i "{키 페어 이름}" {사용자 이름/ID}@{Public DNS}`
-                * 예시 : `$ ssh -i "fc-test.pem" ec2-user@ec2-13-345-67-234.ap-northeast-2.compute.amazonaws.com`
+                * Mac
+                    * 형식 : `$ ssh -i "{키 페어 이름}" {사용자 이름/ID}@{Public DNS}`
+                    * 예시 : `$ ssh -i "fc-test.pem" ec2-user@ec2-12-345-67-891.ap-northeast-2.compute.amazonaws.com`
+                * Windows
+                    * Putty.exe 실행
+                    * 저장한 Settings 불러오기
+                        * Category - Session에서 저장한 Settings Load 선택
+                        * 밑에 Open 선택
+                    * 저장한 Settings가 없는 경우 : [수동으로 다시 접속](https://github.com/higee/elastic/wiki/AWS-EC2-Instance-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%A0%91%EC%86%8D#connect-windows-putty)
             
+            [[ https://github.com/hongck/ELK-Stack/blob/master/images/install/virtual_memory.gif | height = 500px | width = 1024px]]
+
 <a name='jvm'></a>
 #### JVM Options
 
@@ -173,8 +244,10 @@ $ cd fc
     ```
     * 저장 : `ESC 누르고 :wq 입력 후 Enter`
 
+    [[ https://github.com/hongck/ELK-Stack/blob/master/images/install/jvm.gif | height = 500px | width = 1024px]]
 
-<a name='elasticsearch_ network'></a>
+
+<a name='elasticsearch_network'></a>
 #### Network 설정
 
 * elasticsearch config 디렉토리 이동 :  `$ cd /home/ec2-user/fc/elasticsearch-5.6.4/config`
@@ -185,9 +258,11 @@ $ cd fc
     * 예시 : `network.host: ec2-12-345-67-891.ap-northeast-2.compute.amazonaws.com`
 * 저장 : `ESC 입력 후 :wq 후 Enter`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/elasticsearch_yml.gif | height = 500px | width = 1024px]]
+
 ---
 
-<a name='configure_kibana'></a>
+<a name='kibana_network'></a>
 ### Kibana 환경설정
 
 * Kibana config 디렉토리 이동 : `$ cd /home/ec2-user/fc/kibana-5.6.4-linux-x86_64/config`
@@ -204,6 +279,8 @@ $ cd fc
         server.host: "ec2-12-345-67-891.ap-northeast-2.compute.amazonaws.com"
         elasticsearch.url: "http://12.345.67.891:9200"
         ```
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/kibana_yml.gif | height = 500px | width = 1024px]]
+
 ---
 
 <a name='start_elasticsearch'></a>
@@ -218,6 +295,8 @@ $ cd fc
     * 브라우저로 확인 : `http://12.345.67.891:9200` 접속
     * 콘솔로 확인 : `$ curl http://52.78.156.86:9200`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/start_elasticsearch.gif | height = 500px | width = 1024px]]
+
 <a name='start_kibana'></a>
 ### Kibana 시작
 
@@ -229,7 +308,9 @@ $ cd fc
 * Kibana 실행
     * 일반 시작 : `$ bin/kibana`
     * 백그라운드 시작 : `$ nohup bin/kibana &`
-* 확인 : 브라우저로 `http:12.345.67.891:5601` 접속
+* 확인 : 브라우저로 `http://12.345.67.891:5601` 접속
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/install/start_kibana.gif | height = 500px | width = 1024px]]
 
 ---
 
