@@ -28,11 +28,15 @@
 
 * 역할 : (aggregate된) documents 개수 반환
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/count.png | height = 500px | width = 1024px]]
+
 #### Avg Aggregation <a name="avg"></a>
 
 * 역할 : 해당 Field 값의 평균 반환
 * 주요 옵션
     * Field : Avg Agg 적용할 Field 선택
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/avg.gif | height = 500px | width = 1024px]]
 
 #### Sum Aggregation <a name="sum"></a>
 
@@ -40,11 +44,15 @@
 * 주요 옵션
     * Field : Sum Agg 적용할 Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/sum.gif | height = 500px | width = 1024px]]
+
 #### Min Aggregation <a name="min"></a>
 
 * 역할 : 해당 Field 값의 최소값 반환
 * 주요 옵션
     * Field : Min Agg 적용할 Field 선택
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/min.gif | height = 500px | width = 1024px]]
 
 #### Max Aggregation <a name="max"></a>
 
@@ -52,17 +60,23 @@
 * 주요 옵션
     * Field : Max Agg 적용할 Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/max.gif | height = 500px | width = 1024px]]
+
 #### Extended Stats Aggregation <a name="es"></a>
 
 * 역할 : 해당 Field의 주요 통계 자료 반환
 * 주요 옵션
     * Field : Extended Agg 적용할 Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/std.gif | height = 500px | width = 1024px]]
+
 #### Cardinality Aggregation <a name="cd"></a>
 
 * 역할 : 해당 Field 값의 고유한 값의 개수 반환
 * 주요 옵션
     * Field : Cardinality Agg 적용할 Field 선택
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/cardinality.gif | height = 500px | width = 1024px]]
 
 #### Percentiles Aggregation <a name="pa"></a>
 
@@ -71,12 +85,16 @@
     * Field : Percentiles Agg을 적용할 Field 선택 
     * Percents : 백분위 값
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/percentiles.gif | height = 500px | width = 1024px]]
+
 #### Percentile Ranks Aggregation <a name="pr"></a>
 
 * 역할 : 백분위수(Percentile)를 입력하면 백분위(Percentile Rank) 반환
 * 주요 옵션
     * Field : Percentile Ranks Agg을 적용할 Field 선택 
     * Values : 백분위수
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/percentile_ranks.gif | height = 500px | width = 1024px]]
 
 #### Top Hits Aggregation <a name="th"></a>
 
@@ -87,3 +105,7 @@
     * Size : Field 몇 개를 보여줄 지 선택
     * Sort On : Field 값들을 어떻게 정렬할 것인지 기준 설정
     * Order : Sort On된 결과를 오름차순 또는 내림차순으로 정렬
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/top_hit_1.gif | height = 500px | width = 1024px]]
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/metric/top_hit_2.gif | height = 500px | width = 1024px]]
