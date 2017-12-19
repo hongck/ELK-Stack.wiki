@@ -2,6 +2,7 @@ Elasticsearch
 
 * [Data Type](https://github.com/hongck/ELK-Stack/wiki/Data-Type)
 * [API](https://github.com/hongck/ELK-Stack/wiki/API)
+* [Ingest Node]()
 * Aggregation
   * [Bucket Agg](https://github.com/hongck/ELK-Stack/wiki/Bucket-Agg)
   * [Matric Agg](https://github.com/hongck/ELK-Stack/wiki/Matric-Agg)
@@ -10,9 +11,13 @@ Elasticsearch
 
 Logstash
 
-* Input
-* Filter
-* Output
+* 기본 Workflow
+  * [Config 생성]()
+  * Config 편집
+    * [Input]()
+    * [Filter]()
+    * [Output]()
+  * 실행
 
 Kibana
 
@@ -32,11 +37,23 @@ Kibana
   * [JSON Input](https://github.com/hongck/ELK-Stack/wiki/JSON-Input)
   * [Edit Visualization](https://github.com/hongck/ELK-Stack/wiki/Edit-Visualization)
 
-기타
+Beats
+
+* Filebeat()
+* Metricbeat()
+
+Linux
 
 * [AWS EC2 생성 및 접속](https://github.com/hongck/ELK-Stack/wiki/AWS-EC2-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%A0%91%EC%86%8D)
 * [Elastic Stack 설치 및 환경 설정](https://github.com/hongck/ELK-Stack/wiki/Elastic-Stack-%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
-* 필수 Linux 명령어
+* [필수 Linux 명령어]()
+
+연습문제
+
+* [Week 3]()
+* [Week 4]()
+* [Week 5]()
+
 
 
 
