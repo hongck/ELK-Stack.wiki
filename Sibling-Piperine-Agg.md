@@ -23,6 +23,7 @@
     * Metric
         * Aggregation : 적용할 Agg 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/sibling/avg.gif | height = 500px | width = 1024px]]
 
 #### Sum Bucket Aggregation <a name="sum"></a>
 
@@ -33,6 +34,7 @@
     * Metric
         * Aggregation : 적용할 Agg 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/sibling/sum.gif | height = 500px | width = 1024px]]
 
 #### Min Bucket Aggregation <a name="min"></a>
 
@@ -43,6 +45,7 @@
     * Metric
         * Aggregation : 적용할 Agg 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/sibling/min.gif | height = 500px | width = 1024px]]
 
 #### Max Bucket Aggregation <a name="max"></a>
 
@@ -52,3 +55,6 @@
         * Aggregation : 적용할 Agg 선택
     * Metric
         * Aggregation : 적용할 Agg 선택
+
+
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/aggregation/sibling/max.gif | height = 500px | width = 1024px]]
