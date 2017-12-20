@@ -12,7 +12,7 @@ Elasticsearch
 Logstash
 
 * 기본 Workflow
-  * [Config 생성]()
+  * [Config 생성](https://github.com/hongck/ELK-Stack/wiki/Logstash-config-%EC%83%9D%EC%84%B1)
   * Config 편집
     * [Input]()
     * [Filter]()
