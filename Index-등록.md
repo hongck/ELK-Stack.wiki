@@ -1,3 +1,4 @@
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/index_pattern.gif | height = 500px | width = 1024px]]
 
 ### 목록
 
@@ -21,27 +22,33 @@
 <a name='index_pattern'></a>
 ### Management에서 Index Patterns 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/index_patterns.png | height = 500px | width = 1024px]]
 
 ### 기존에 Kibana에 어떤 index도 등록하지 않았을 경우 아래와 같은 화면이 나온다.
    
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/create_index_pattern.png | height = 500px | width = 1024px]]
 
 <a name='index_pattern_input'></a>
 ### Index Pattern 입력
 
 * 특정 elasticsearch index만 보고 싶을 때 : 정확히 index 이름 입력
    
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/configure_an_index_pattern.png | height = 500px | width = 1024px]]
 
 * 복수개의 elasticsearch index를 보고 싶을 때 : wildcard를 적절히 이용해서 입력
   
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/configure_index_patterns.png | height = 500px | width = 1024px]]
 
 <a name='time_filter'></a>
 ### Time Filter field name
 
 * kibana는 기본적으로 시계열 데이터가 들어올 것이라고 생각한다.
  
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/time_filter.png | height = 500px | width = 1024px]]
 
 * 복수개의 시계열 field가 존재할 경우, 기준으로 삼을 field를 선택한다.
     
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/time_filters.png | height = 500px | width = 1024px]]
 
 * 만약에 시계열 Field가 존재하지 않거나 선택하고 싶지 않으면 `I don't want to use the Time Filter`를 선택한다.
 
