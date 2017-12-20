@@ -47,6 +47,7 @@
 * 예시 : `셔츠` 
 * 예시 설명 : 임의의 Field Value가 `셔츠`인 Documents 찾기
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/keyword.png | height = 500px | width = 1024px]]
 
 <a name='field_match'></a>
 #### Field Match 검색
@@ -55,6 +56,7 @@
 * 예시 : `배송메모:부재중` 
 * 예시 설명 : `배송메모` Field의 Value가 `부재중`인 Documents 찾기
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/field_match.png | height = 500px | width = 1024px]]
 
 <a name='exact_field_match'></a>
 #### Exact Field Match 검색
@@ -67,6 +69,7 @@
     * `배송메모` Field의 Value가 정확히 `상품 이상`인 Documents 찾기
     * 큰 따옴표 없이 검색할 경우 `배송메모`가 `상품` 또는 `이상`인 Documents를 찾게된다.
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exact_field_match.png | height = 500px | width = 1024px]]
 
 <a name='must_be_present'></a>
 #### Must be present 검색
@@ -75,6 +78,7 @@
 * 예시 : `_exists_:상품분류` 
 * 예시 설명 : `상품분류` Field가 존재하는 Documents 찾기
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/must_be_present.png | height = 500px | width = 1024px]]
 
 <a name='must_not_be_present'></a>
 #### Must not be present 검색
@@ -83,6 +87,7 @@
 * 예시 : `_missing_:상품분류` 
 * 예시 설명 : `상품분류` Field가 존재하지 않는 Documents 찾기
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/must_not_be_present.png | height = 500px | width = 1024px]]
 
 <a name='and'></a>
 #### AND 검색
@@ -95,7 +100,8 @@
     * 임의 Field의 Value가 `셔츠`와 `서울특별시`인 Documents 찾기
     * `고객성별` Field가 `여성`이고 `고객나이` Field가 `40`인 Documents 찾기
 
-
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/and_keyword.png | height = 500px | width = 1024px]]
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/and_field.png | height = 500px | width = 1024px]]
 
 <a name='or'></a>
 #### OR 검색
@@ -108,7 +114,8 @@
     * 임의의 Field 값이 `셔츠`거나 `서울특별시`인 Documents 찾기
     * `고객성별` Field Value가 `여성`이거나 `고객나이` Field Value가 `40`인 Documents 찾기
 
-
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/or_keyword.png | height = 500px | width = 1024px]]
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/or_field.png | height = 500px | width = 1024px]]
 
 <a name='not'></a>
 #### NOT 검색
@@ -121,7 +128,8 @@
     * 임의의 Field Value가 `셔츠`가 아닌 Documents 찾기
     * `고객성별` Field Value가 `여성`이 아닌 Documents 찾기
 
-
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/not_keyword.png | height = 500px | width = 1024px]]
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/not_field.png | height = 500px | width = 1024px]]
 
 <a name='grouping'></a>
 #### Grouping 검색
@@ -134,7 +142,8 @@
     * 임의의 Field의 Value가 `셔츠`가 아니면서 임의의 Field Value가 `20대`이거나 `서울특별시`인 Documents 찾기
     * `고객성별` Field의 Value가 `여성`이 아니면서 `상풍분류` Field의 Value가 `셔츠`이거나 `구매사이트` Field의 Value가 `티몬`인 Documents 찾기
 
-
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/grouping_keyword.png | height = 500px | width = 1024px]]
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/grouping_field.png | height = 500px | width = 1024px]]
 
 <a name='term'></a>
 #### Term 검색
@@ -147,7 +156,8 @@
     * 임의의 Field의 Value가 `우리`거나 `니트`인 Documents 찾기
     * `상품분류` Field의 Value가 `니트`거나 `코트`인 Documents 찾기
 
-
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/term_keyword.png | height = 500px | width = 1024px]]
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/term_field.png | height = 500px | width = 1024px]]
 
 <a name='fuzzy'></a>
 #### Fuzzy 검색
@@ -169,7 +179,8 @@
         * 검색어가 3~5글자 사이 : 한 글자 차이 허용
         * 검색어가 5글자 이상 : 두 글자 차이 허용
 
-
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/fuzzy_keyword.png | height = 500px | width = 1024px]]
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/fuzzy_field.png | height = 500px | width = 1024px]]
 
 <a name='proximity'></a>
 #### Proximity 검색
@@ -195,6 +206,7 @@
     * `상품가격` Field Value가 `5000`보다 크거나 같은 Documents 찾기
     * `상품가격` Field Value가 `5000`보다 작거나 같읕 Documents 찾기
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/numeric_values.png | height = 500px | width = 1024px]]
 
 <a name='range'></a>
 #### Range 검색
@@ -209,7 +221,8 @@
     * `상품가격` Field Value가 `1000 이상 & 10000 미만`인 Documents 찾기
     * `tag` Field Value가 `alpha ~ omega` 사이인 Documents 찾기
 
-
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/range_date.png | height = 500px | width = 1024px]]
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/range_number.png | height = 500px | width = 1024px]]
 
 <a name='wildcard_?'></a>
 #### Wildcard ? 검색
@@ -222,7 +235,9 @@
     * 임의의 Field Value가 `서`로 시작하고 `특별시`로 끝나는 5글자인 모든 Documents 찾기 (서울특별시)
     * `구매사이트` Field Value가 `쿠`로 시작하는 2글자인 모든 Documents 찾기 (쿠팡)
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/wildcard_keyword.png | height = 500px | width = 1024px]]
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/wildcard_field.png | height = 500px | width = 1024px]]
 
 <a name='wildcard_*'></a>
 #### Wildcard * 검색
@@ -235,7 +250,9 @@
     * 임의의 Field Value가 `전라`로 시작하는 모든 Documents 찾기 (전라북도, 전라남도)
     * `상품분류` Field Value가 `가`로 시작하는 모든 Documents 찾기 (가디건)
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/wildcard_*_keyword.png | height = 500px | width = 1024px]]
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/wildcard_*_field.png | height = 500px | width = 1024px]]
 
 ---
 
@@ -246,6 +263,7 @@
 
 `*`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-1.png | height = 500px | width = 1024px]]
 
 
 <a name='ex-2'></a>
@@ -253,64 +271,74 @@
 
 `고객성별 : 여성`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-2.png | height = 500px | width = 1024px]]
 
 <a name='ex-3'></a>
 #### 결제카드가 우리 또는 국민인 Documents 개수는? 
 
 `결제카드 : (우리 국민)`
 
-
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-3.1.png | height = 500px | width = 1024px]]
 
 `결제카드 : 우리 OR 결제카드 : 국민`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-3.2.png | height = 500px | width = 1024px]]
 
 <a name='ex-4'></a>
 #### 결제카드가 우리 또는 국민이면서 고객나이가 30대인 Documents 개수는? 
 
 `결제카드 : (우리 국민) AND 고객나이 : [30 TO 39]`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-4.png | height = 500px | width = 1024px]]
 
 <a name='ex-5'></a>
 #### 결제카드가 우리 또는 국민이면서 고객나이가 30대인이면서 고객주소_시도가 서울특별시가 아닌 Documents 개수는?
 
 `결제카드 : (우리 국민) AND 고객나이 : [30 TO 39] AND NOT 고객주소_시도 : 서울특별시`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-5.png | height = 500px | width = 1024px]]
 
 <a name='ex-6'></a>
 #### 구매사이트가 쿠팡 또는 옥션이면서 고객성별이 여성이며 상품개수가 1~3인 Documents 개수는?
 
 `구매사이트 : (쿠팡 옥션) AND 고객성별 : 여성 AND 상품개수 : [1 TO 3]`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-6.png | height = 500px | width = 1024px]]
 
 <a name='ex-7'></a>
 #### 상품개수가 0-2이거나 4-5인 Documents 개수는?
 
 `상품개수 : [0 TO 2] OR 상품개수 : [4 TO 5]`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-7.png | height = 500px | width = 1024px]]
 
 <a name='ex-8'></a>
 #### 고객성별이 남성이면서 20대이거나 고객성별이 여성이면서 30대인 Documents 개수는?
 
 `(고객성별 : 남성 AND 고객나이 : [20 TO 29]) OR (고객성별 : 여성 AND 고객나이 : [30 TO 39])`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-8.png | height = 500px | width = 1024px]]
 
 <a name='ex-9'></a>
 #### 구매사이트가 22번가(오타 아니에요)와 매우 비슷한 Documents 개수는?
 
 `구매사이트 : 22번가~2`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-9.png | height = 500px | width = 1024px]]
 
 <a name='ex-10'></a>
 #### 고객주소_도시가 “경상”으로 시작하는 Documents 개수는?
 
 `고객주소_시도 : 경상*`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-10.png | height = 500px | width = 1024px]]
 
 <a name='ex-11'></a>
 #### 상품분류가 “셔”로 시작하는 2글자인 Documents 개수는?
 
 `상품분류 : 셔?`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/search/exercise/ex-11.png | height = 500px | width = 1024px]]
 
 ---
 
