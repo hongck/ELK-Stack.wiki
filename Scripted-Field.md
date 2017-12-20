@@ -26,22 +26,27 @@
 <a name='management'></a>
 Management에서 Index Patterns 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/main.png | height = 500px | width = 1024px]]
 
 <a name='select_index'></a>
 Index 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/select_index.png | height = 500px | width = 1024px]]
 
 <a name='scripted_field'></a>
 Scripted Fields 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/scripted_field.png | height = 500px | width = 1024px]]
 
 <a name='add_scripted_field'></a>
 Add Scripted Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/add_scripted_field.png | height = 500px | width = 1024px]]
 
 <a name='create_field'></a>
 Create Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/scripted_field_create_field.png | height = 500px | width = 1024px]]
 
 * Name : Scripted Field 이름 설정
 * Language : Painless 또는 (Lucene) Expression 선택
@@ -67,6 +72,7 @@ Create Field 선택
     * `doc['상품가격'].value / 10`, `doc['상품가격'].value / doc['상품개수'].value`
     * `doc['상품가격'].value % 10`, `doc['상품가격'].value % doc['상품개수'].value`
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/scripted_field_numeric.png | height = 500px | width = 1024px]]
 
 <a name='date'></a>
 #### Date Field
@@ -90,6 +96,7 @@ Create Field 선택
 | minute         |  `doc['t'].date.minuteOfHour` | (한 시간 중) 몇 분째인지 출력 | 0-59 |
 | second         |  `doc['t'].date.secondOfDay` | (하루 중) 몇 초째인지 출력 | 0-86399 |
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/scripted_field_date.png | height = 500px | width = 1024px]]
 
 <a name='string'></a>
 #### String Field
@@ -100,6 +107,7 @@ Create Field 선택
 * 예시
     * 'Field 값은...' + doc['Field 이름'].value + '...입니다.'
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/scripted_field_string.png | height = 500px | width = 1024px]]
 
 <a name='geo'></a>
 #### Geo Point Field
@@ -133,6 +141,7 @@ Create Field 선택
         } 
         return "50대 이상"
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/management/scripted_field_logic.png | height = 500px | width = 1024px]]
 
 ---
 
