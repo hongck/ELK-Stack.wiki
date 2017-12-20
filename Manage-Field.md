@@ -38,6 +38,7 @@ url 형태로 formatting해서 kibana에서 url로 직접 링크연결을 가능
     * `Url Template` 부분에 `{{rawValue}}` 입력
     * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/full_url.gif | height = 500px | width = 1024px]]
 
 * Field Value가 domain 뒤의 번호일 경우 `"index_url" : "221094794994"`
 
@@ -49,6 +50,7 @@ url 형태로 formatting해서 kibana에서 url로 직접 링크연결을 가능
     * `Url Template` 부분에 `http://higee.io/{{value}}` 입력
     * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/index_url.gif | height = 500px | width = 1024px]]
 
 <a name='lower'></a>
 #### String - Lower Case
@@ -63,6 +65,7 @@ url 형태로 formatting해서 kibana에서 url로 직접 링크연결을 가능
 * Transform을 `Lower Case` 선택
 * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/lower.gif | height = 500px | width = 1024px]]
 
 <a name='upper'></a>
 #### String - Upper Case
@@ -77,6 +80,7 @@ url 형태로 formatting해서 kibana에서 url로 직접 링크연결을 가능
 * Transform을 `Upper Case` 선택
 * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/upper.gif | height = 500px | width = 1024px]]
 
 <a name='title'></a>
 #### String - Title Case
@@ -91,6 +95,7 @@ url 형태로 formatting해서 kibana에서 url로 직접 링크연결을 가능
 * Transform을 `Title Case` 선택
 * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/upper.gif | height = 500px | width = 1024px]]
 
 ### Number
 
@@ -107,6 +112,7 @@ Number Value를 Bytes 형태로 표시
 * 원하는 Numeral.js format pattern 형식 입력, default `0,0.[000]b`
 * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/bytes.gif | height = 500px | width = 1024px]]
 
 <a name='percentage'></a>
 #### Percentage
@@ -121,6 +127,7 @@ Number Value를 Percentage(%) 형태로 표시
 * 원하는 Numeral.js format pattern 형식 입력, default `0,0.[000]%`
 * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/percentage.gif | height = 500px | width = 1024px]]
 
 <a name='number'></a>
 #### Number
@@ -135,6 +142,7 @@ Number Value를 Percentage(%) 형태로 표시
 * 원하는 Numeral.js format pattern 형식 입력, default `0,0.[000]`
 * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/number.gif | height = 500px | width = 1024px]]
 
 <a name='duration'></a>
 #### Duration
@@ -149,6 +157,7 @@ Number Value를 Duration 형태로 표시
 * Input Format과 Output Format을 원하는 형태로 설정
 * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/duration.gif | height = 500px | width = 1024px]]
 
 ### Date
 
@@ -162,6 +171,7 @@ Number Value를 Duration 형태로 표시
     * moment.js format pattern를 원하는 설저에 맞게 설정
     * Update Field 선택
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/date.gif | height = 500px | width = 1024px]]
 
 * 주요 옵션
 
@@ -189,6 +199,9 @@ Number Value를 Duration 형태로 표시
 
 * 위의 옵션을 원하는 조건에 맞게 조합해서 `moment.js format pattern`에 입력한다
 
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/date1.png | height = 500px | width = 1024px]]
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/date2.png | height = 500px | width = 1024px]]
+[[ https://github.com/hongck/ELK-Stack/blob/master/images/manage_field/date3.png | height = 500px | width = 1024px]]
 
 ### Source
 
